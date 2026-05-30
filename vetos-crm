@@ -1,0 +1,9 @@
+# 1. Crie repositório no GitHub (github.com → New repository → vetos-crm)
+
+# 2. Na pasta do projeto:
+cd vetos-deploy
+git init
+git add .
+git commit -m "feat: VetOS CRM v1.0 MVP"
+git remote add origin https://github.com/SEU_USUARIO/vetos-crm.git
+git push -u origin main
